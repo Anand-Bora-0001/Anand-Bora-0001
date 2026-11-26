@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Anand Bora — AI Engineer at Flid AI. Building open-source BI that people and agents can trust." />
+<img src="./assets/hero.svg" width="100%" alt="Anand Bora — Product Engineer at Flid AI. Building open-source BI that people and agents can trust." />
 
 <br/>
 
 <p>
-<a href="https://flid.ai/"><img src="https://img.shields.io/badge/AI_Engineer-Flid_AI-a78bfa?style=for-the-badge&amp;labelColor=171329" alt="AI Engineer at Flid AI" /></a>
+<a href="https://flid.ai/"><img src="https://img.shields.io/badge/Product_Engineer-Flid_AI-a78bfa?style=for-the-badge&amp;labelColor=171329" alt="Product Engineer at Flid AI" /></a>
 <a href="https://github.com/flidai/leapview"><img src="https://img.shields.io/badge/Building-LeapView-67e8f9?style=for-the-badge&amp;labelColor=171329" alt="Building LeapView" /></a>
 <img src="https://img.shields.io/badge/Pune-India-f9a8d4?style=for-the-badge&amp;labelColor=171329" alt="Based in Pune, India" />
 </p>
@@ -17,7 +17,7 @@
 <a href="mailto:anandbora241@gmail.com"><b>Email</b></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Building+LeapView+at+Flid+AI;AI+agents+that+work+within+the+rules;Go+%2B+DuckDB+%2B+Python+%2B+TypeScript;From+first+idea+to+production." width="100%" alt="Building LeapView at Flid AI. AI agents that work within the rules. Go, DuckDB, Python and TypeScript. From first idea to production." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3200&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Product+Engineer+at+Flid+AI;Building+LeapView+at+Flid+AI;AI+agents+that+work+within+the+rules;Go+%2B+DuckDB+%2B+Python+%2B+TypeScript;From+first+idea+to+production." width="100%" alt="Product Engineer at Flid AI. Building LeapView at Flid AI. AI agents that work within the rules. Go, DuckDB, Python and TypeScript. From first idea to production." />
 
 </div>
 
@@ -27,7 +27,9 @@
 <tr>
 <td width="62%" valign="top">
 
-I'm **Anand**, an **AI Engineer at [Flid AI](https://flid.ai/)**, where I help build **[LeapView](https://github.com/flidai/leapview)**, open-source BI for governed analytics.
+I'm **Anand**, a **Product Engineer at [Flid AI](https://flid.ai/)**, where I own the product experience of **[LeapView](https://github.com/flidai/leapview)**, open-source BI for governed analytics: the web app, the MCP server and API, the assistant UX and the design system. I make the product and UX calls, and our coding agents build to my specs.
+
+I also build the applications that run on top of it for customers, starting with a **Sales Engineering Assistant**, delivered as fixed-price work to a clear spec.
 
 I work across the whole stack: product interfaces, backend services, data systems and applied AI. I take features from first idea to production, and I care most about the part around the model: how an agent uses tools, how data moves through a system, and how to keep powerful software simple to use.
 
@@ -36,7 +38,9 @@ I work across the whole stack: product interfaces, backend services, data system
 
 **At a glance**
 
-- 🏢 AI Engineer, Flid AI
+- 🏢 Product Engineer, Flid AI
+- 🎨 Own product experience: web app, MCP/API, assistant UX
+- 🧩 Building customer applications
 - 📊 Building LeapView
 - 📍 Pune, India · remote
 - 🎓 Savitribai Phule Pune University
@@ -84,7 +88,8 @@ I work across the whole stack: product interfaces, backend services, data system
 
 | | Role | Highlights |
 | :-- | :-- | :-- |
-| 🚀 | **AI Engineer** · [Flid AI](https://flid.ai/)<br/><sub>Aug 2026 – present · Remote</sub> | Building [LeapView](https://github.com/flidai/leapview) across agents, analytics, the UI and delivery. |
+| 🚀 | **Product Engineer** · [Flid AI](https://flid.ai/)<br/><sub>Nov 2026 – present · Remote</sub> | Own product experience for [LeapView](https://github.com/flidai/leapview): the web app, MCP/API, assistant UX and design system. Build customer applications on top of it, starting with a Sales Engineering Assistant. |
+| 🤖 | **AI Engineer** · [Flid AI](https://flid.ai/)<br/><sub>Aug – Nov 2026 · Remote</sub> | Built [LeapView](https://github.com/flidai/leapview) across agents, analytics, the UI and delivery. |
 | 🐍 | **Python Developer Intern** · aiadventures<br/><sub>Jan – Feb 2025 · Pune</sub> | Automated attendance analysis with Python and the Google Sheets API ([Absence Detection](https://github.com/Anand-Bora-0001/Absence-Detection-System)), and built a full-stack [certificate generator](https://github.com/Anand-Bora-0001/Bulk-Certificate-Generator) with Flask. |
 | ☕ | **Java Developer Intern** · ShadowFox<br/><sub>Feb 2025 · Remote</sub> | Built five Java projects, from a JUnit-tested banking system to a Spring Boot [microservices store](https://github.com/Anand-Bora-0001/Ecommerce-App) ([all work](https://github.com/Anand-Bora-0001/ShadowFox)). |
 
