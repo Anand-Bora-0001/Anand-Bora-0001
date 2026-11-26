@@ -199,7 +199,7 @@ Data governance and analytics: metadata discovery, data quality, lineage, PII co
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/flidai/alloycatalog.com/issues/1#issuecomment-6988116316) in [flidai/alloycatalog.com](https://github.com/flidai/alloycatalog.com)
+1. ❌ Closed PR [#15](https://github.com/flidai/flid.ai/pull/15) in [flidai/flid.ai](https://github.com/flidai/flid.ai)
 <!--END_SECTION:activity-->
 
 </details>
