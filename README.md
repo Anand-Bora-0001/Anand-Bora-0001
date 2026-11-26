@@ -29,7 +29,7 @@
 
 I'm **Anand**, a **Product Engineer at [Flid AI](https://flid.ai/)**, where I own the product experience of **Alloy Catalog**, engineering master data from CAD and ERP, and **[LeapView](https://github.com/flidai/leapview)**, open-source BI for governed analytics: the web app, the MCP server and API, the assistant UX and the design system. I make the product and UX calls, and our coding agents build to my specs.
 
-I also build the applications that run on top of them for customers, starting with a **Sales Engineering Assistant**, delivered as fixed-price work to a clear spec.
+I also build the applications that run on top of them for customers, starting with a **Sales Engineering Assistant**.
 
 I work across the whole stack: product interfaces, backend services, data systems and applied AI. I take features from first idea to production, and I care most about the part around the model: how an agent uses tools, how data moves through a system, and how to keep powerful software simple to use.
 
