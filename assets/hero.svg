@@ -25,7 +25,7 @@ text {font-family: 'Segoe UI', Arial, sans-serif} .mono {font-family: Consolas, 
 <circle cx="776" cy="167" r="43" fill="#15172f" stroke="url(#spectrum)" stroke-width="2"/>
 </g>
 <text x="776" y="178" text-anchor="middle" font-size="30" font-weight="700" fill="url(#spectrum)">AB</text>
-<text x="44" y="53" class="mono" font-size="12" letter-spacing="3" fill="#a5b4cc">PRODUCT ENGINEERING / FULL STACK / APPLIED AI</text>
+<text x="44" y="53" class="mono" font-size="12" letter-spacing="3" fill="#a5b4cc">AI ENGINEERING / FULL STACK / DATA SYSTEMS</text>
 <text x="42" y="132" font-size="64" font-weight="750" letter-spacing="-2" fill="#f5f3ff">Anand Bora<tspan fill="#67e8f9">.</tspan></text>
 <text x="46" y="172" font-size="21" fill="#c4b5fd">Product Engineer <tspan fill="#75839e">@</tspan> <tspan fill="#f9a8d4">Flid AI</tspan></text>
 <text x="46" y="218" font-size="23" font-weight="600" fill="#e2e8f0">Building open-source BI</text><text x="46" y="249" font-size="23" font-weight="600" fill="#e2e8f0">that people and agents can trust.</text>

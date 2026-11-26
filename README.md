@@ -27,9 +27,9 @@
 <tr>
 <td width="62%" valign="top">
 
-I'm **Anand**, a **Product Engineer at [Flid AI](https://flid.ai/)**, where I own the product experience of **[LeapView](https://github.com/flidai/leapview)**, open-source BI for governed analytics: the web app, the MCP server and API, the assistant UX and the design system. I make the product and UX calls, and our coding agents build to my specs.
+I'm **Anand**, a **Product Engineer at [Flid AI](https://flid.ai/)**, where I own the product experience of **Alloy Catalog**, engineering master data from CAD and ERP, and **[LeapView](https://github.com/flidai/leapview)**, open-source BI for governed analytics: the web app, the MCP server and API, the assistant UX and the design system. I make the product and UX calls, and our coding agents build to my specs.
 
-I also build the applications that run on top of it for customers, starting with a **Sales Engineering Assistant**, delivered as fixed-price work to a clear spec.
+I also build the applications that run on top of them for customers, starting with a **Sales Engineering Assistant**, delivered as fixed-price work to a clear spec.
 
 I work across the whole stack: product interfaces, backend services, data systems and applied AI. I take features from first idea to production, and I care most about the part around the model: how an agent uses tools, how data moves through a system, and how to keep powerful software simple to use.
 
@@ -41,6 +41,7 @@ I work across the whole stack: product interfaces, backend services, data system
 - 🏢 Product Engineer, Flid AI
 - 🎨 Own product experience: web app, MCP/API, assistant UX
 - 🧩 Building customer applications
+- 🗂️ Building Alloy Catalog
 - 📊 Building LeapView
 - 📍 Pune, India · remote
 - 🎓 Savitribai Phule Pune University
@@ -88,7 +89,7 @@ I work across the whole stack: product interfaces, backend services, data system
 
 | | Role | Highlights |
 | :-- | :-- | :-- |
-| 🚀 | **Product Engineer** · [Flid AI](https://flid.ai/)<br/><sub>Nov 2026 – present · Remote</sub> | Own product experience for [LeapView](https://github.com/flidai/leapview): the web app, MCP/API, assistant UX and design system. Build customer applications on top of it, starting with a Sales Engineering Assistant. |
+| 🚀 | **Product Engineer** · [Flid AI](https://flid.ai/)<br/><sub>Nov 2026 – present · Remote</sub> | Own product experience for Alloy Catalog and [LeapView](https://github.com/flidai/leapview): the web app, MCP/API, assistant UX and design system. Build customer applications on top of them, starting with a Sales Engineering Assistant. |
 | 🤖 | **AI Engineer** · [Flid AI](https://flid.ai/)<br/><sub>Aug – Nov 2026 · Remote</sub> | Built [LeapView](https://github.com/flidai/leapview) across agents, analytics, the UI and delivery. |
 | 🐍 | **Python Developer Intern** · aiadventures<br/><sub>Jan – Feb 2025 · Pune</sub> | Automated attendance analysis with Python and the Google Sheets API ([Absence Detection](https://github.com/Anand-Bora-0001/Absence-Detection-System)), and built a full-stack [certificate generator](https://github.com/Anand-Bora-0001/Bulk-Certificate-Generator) with Flask. |
 | ☕ | **Java Developer Intern** · ShadowFox<br/><sub>Feb 2025 · Remote</sub> | Built five Java projects, from a JUnit-tested banking system to a Spring Boot [microservices store](https://github.com/Anand-Bora-0001/Ecommerce-App) ([all work](https://github.com/Anand-Bora-0001/ShadowFox)). |
